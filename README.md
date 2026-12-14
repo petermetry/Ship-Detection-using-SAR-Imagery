@@ -34,7 +34,7 @@ Average detections fell from about **32 ships/day** (December to January) to **1
 
 ## Kharg Island oil spill
 
-The notebook `kharj` compares Sentinel-1 and Sentinel-2 over Kharg Island (May 2026) to detect an oil spill.
+The notebook [`kharj.ipynb`](kharj.ipynb) compares Sentinel-1 and Sentinel-2 over Kharg Island (May 2026) to detect an oil spill.
 
 <table>
   <tr>
@@ -59,5 +59,8 @@ The notebook `kharj` compares Sentinel-1 and Sentinel-2 over Kharg Island (May 2
 ## Requirements
 * A valid Google Earth Engine account.
 
+## Team
+Earth Observation project, Sapienza University of Rome (Aerospace Engineering). The presentation ([PresEO.pdf](PresEO.pdf)) credits **Francesco Di Monaco** and **Jacopo Egisto Paratore**.
+
 ---
-Figures are taken from the project presentation ([PresEO.pdf](PresEO.pdf)) and the `kharj` notebook. Contains modified Copernicus Sentinel data (2025–2026).
+Figures are taken from the project presentation ([PresEO.pdf](PresEO.pdf)) and the [`kharj.ipynb`](kharj.ipynb) notebook. Contains modified Copernicus Sentinel data (2025–2026).
