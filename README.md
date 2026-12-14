@@ -52,7 +52,7 @@ The notebook [`kharj.ipynb`](kharj.ipynb) compares Sentinel-1 and Sentinel-2 ove
 
 ## Usage
 1. Open the [Google Earth Engine Code Editor](https://code.earthengine.google.com/).
-2. Copy the contents of `main`.
+2. Copy the contents of `main.js`.
 3. Paste the code into the center editor panel.
 4. Click **Run** at the top of the editor.
 
